@@ -314,3 +314,6 @@
 	url = https://github.com/eadaradhiraj/latin-grammar-in-skt.git
 	update = merge
 	branch = main
+[submodule "vyAkaraNam/ashtadhyayi_com_transforms"]
+	path = vyAkaraNam/ashtadhyayi_com_transforms
+	url = https://github.com/sanskrit/ashtadhyayi_com_transforms.git
