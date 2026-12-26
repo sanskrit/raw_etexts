@@ -1,0 +1,13 @@
+{
+    "files.exclude": {
+        "mixed/vishvAsa": true,
+        "mixed/vishvAsa/**": true
+    },
+    "files.watcherExclude": {
+        "**/mixed/vishvAsa/**": true
+    },
+    "search.exclude": {
+        "mixed/vishvAsa": true,
+        "mixed/vishvAsa/**": true
+    }
+}
